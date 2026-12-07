@@ -110,8 +110,8 @@ print(f"✅ Using device: {device}")
 csv_file = r""
 dataset = DatasetLoader(csv_file)
 
-# ✅ 将验证集比例改成 40%
-val_size = int(0.4 * len(dataset))
+# ✅ 将验证集比例改成 20%
+val_size = int(0.2 * len(dataset))
 train_size = len(dataset) - val_size
 
 # ✅ 固定随机种子确保划分一致性
